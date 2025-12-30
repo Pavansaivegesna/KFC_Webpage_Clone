@@ -1,0 +1,409 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+/* Chrome, Edge, Safari */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+body {
+  width: 100vw;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+#loc{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    /* gap: 7px; */
+    /* border-top: 0.2px solid rgb(110, 108, 108); */
+    /* border-bottom: 0.2px solid rgb(110, 108, 108); */
+}
+#loc img{
+    position: relative;
+    right: 12px;
+    width: 20px;
+    height: 20px;
+}
+#loc p{
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+}
+#loc button{
+    font-family: 'Inter', sans-serif;
+    width: 90px;
+    height: 30px;
+    color: white;
+    background-color: black;
+    /* text-align: center; */
+    padding: 8px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 17px;
+}
+
+.headSection{
+    border-top: 0.1px gray solid;
+    border-bottom: 0.1px gray solid;
+    width: 100vw;
+    height: 100px;
+    gap: 30px;
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#kfc_logo{
+    width: 70px;
+    height: 70px;
+    margin-left: 100px;
+    
+}
+#kfc_bucket{
+    width: 60px;
+    height: 60px;
+    margin-right: 160px;
+}
+#s1{
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    position: relative;
+    right: 200px;
+    font-weight: bold;
+}
+#s2{
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    position: relative;
+    right: 400px;
+    font-weight: bold;
+}
+.headSection button{
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    outline: none;
+    border: none;
+    padding: 5px;
+    position: relative;
+    left: 190px;
+    background-color: white;
+}
+
+.Start{
+    width: 100vw;
+    height: 70px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.Start p{
+    font-family: "Oswald";
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0.1px;
+    /* position: relative;
+    right: 100px; */
+}
+.Start button{
+    width: 150px;
+    height: 40px;
+    outline: none;
+    margin: none;
+    border: none;
+    border-radius: 30px;
+    background-color: red;
+    font-weight: bold;
+}
+
+#space{
+    width: 100vw;
+    height: 50px;
+}
+.main p{
+    font-family: "Oswald";
+    font-size: 30px;
+    font-weight: bold;
+    position: relative;
+    left: 100px;
+    top: 40px;
+}
+
+.category-section {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 20px;
+  padding: 40px 80px;
+  background: white;
+}
+
+/* BIG CARD */
+.big-card {
+  height: 470px;
+  font-family: "Oswald";
+  font-size: 20px;
+  font-weight: bold;
+  padding: 20px;
+  text-align: center;
+  background-color: rgb(248, 240, 233);
+}
+
+.big-card img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.big-card p {
+  margin-top: 60px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* SMALL CARDS */
+.small-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.small-cards div {
+  background-color: rgb(248, 240, 233);
+  border-radius: 16px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.small-cards div:hover {
+  transform: scale(1.04);
+}
+
+.small-cards img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.small-cards p {
+  font-family: "Oswald";
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.menu-grid {
+  padding: 60px 80px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* MENU CARD */
+.menu-card {
+  background-color: rgb(248, 240, 233);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+}
+
+.menu-card img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.menu-card p {
+  font-family: "Oswald";
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* BIG TEXT CARD */
+.menu-big-text {
+  grid-column: span 3;
+  background: #fafafa;
+  border-radius: 16px;
+  display: flex; 
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center; */
+}
+
+.offers-section {
+  margin-top: 60px;
+  position: relative;
+  left: 35px;
+  /* padding: 60px 80px; */
+  /* display: flex;
+  flex-direction: row;
+  justify-content: center; */
+  align-items: center;
+  overflow-x: auto;
+ }
+
+/* OFFER CARD */
+.offer-card {
+  /* min-width: 200px; */
+  background-color: rgb(248, 240, 233);
+  border-radius: 20px;
+  padding-bottom: 20px;
+  text-align: center;
+}
+
+.offer-card img {
+  width: 300px;
+  border-radius: 20px 20px 0 0;
+}
+
+.offer-card h4 {
+ font-family: "Oswald";
+  /* font-size: 20px; */
+  font-weight: bold;
+}
+
+.offer-card p {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* APPLY BUTTON */
+.offer-card button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.offer-card button:hover {
+  background: #333;
+}
+
+.red{
+  height: 100px;
+}
+
+#redtape{
+    /* height: 70px; */
+    width: 100px;
+    position: relative;
+    left: 80px;
+}
+
+#redp{
+    font-family: "Oswald";
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 0.1px;
+    position: relative;
+    left: 89px;
+    top: 50px;
+}
+
+.kfc-footer {
+  background: #1c1c1c;
+  color: #ffffff;
+  padding: 60px 80px 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* TOP SECTION */
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(8, auto);
+  gap: 40px;
+  align-items: start;
+}
+
+/* LOGO */
+.footer-logo img {
+  width: 60px;
+}
+
+/* COLUMNS */
+.footer-col h4 {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #cfcfcf;
+  cursor: pointer;
+}
+
+.footer-col p:hover {
+  color: #ffffff;
+}
+
+/* FIND KFC */
+.find-kfc .find {
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* APP BUTTONS */
+.footer-apps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-apps img {
+  width: 140px;
+  cursor: pointer;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: #bdbdbd;
+}
+
+/* SOCIAL */
+.social-icons span {
+  font-size: 18px;
+  margin-left: 15px;
+  cursor: pointer;
+}
